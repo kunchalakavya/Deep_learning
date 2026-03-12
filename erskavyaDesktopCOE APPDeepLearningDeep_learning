@@ -1,0 +1,35 @@
+[33mcommit 574a7a618bde7faeb34d00f041291a265ce7c5e8[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;32mDL[m[33m)[m
+Author: Kunchala Kavya <kunchalakavya9@gmail.com>
+Date:   Thu Mar 12 10:22:59 2026 +0530
+
+    Updated README.md with project details
+
+ README.md | 2 [32m++[m
+ 1 file changed, 2 insertions(+)
+
+[33mcommit da7c5b5e0e4b8c37a62082477e1e57ab73164c2a[m
+Author: Kunchala Kavya <kunchalakavya9@gmail.com>
+Date:   Thu Mar 12 10:19:49 2026 +0530
+
+    Added requirements.txt
+
+ requirements.txt | 6 [32m+++++[m[31m-[m
+ 1 file changed, 5 insertions(+), 1 deletion(-)
+
+[33mcommit 64a317e1797a5fcdd3693b83698ee1b781464a0f[m
+Author: kunchala kavya <kunchalakavya9@gmail.com>
+Date:   Thu Mar 12 10:09:59 2026 +0530
+
+    Create requirements.txt
+
+ requirements.txt | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+
+[33mcommit 571ad39fa2d1c1b194f24f32d1b02869bb02052a[m
+Author: kunchala kavya <kunchalakavya9@gmail.com>
+Date:   Thu Mar 12 10:09:25 2026 +0530
+
+    Create README.md
+
+ README.md | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
